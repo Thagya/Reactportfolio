@@ -1,12 +1,65 @@
-# React + Vite
+# ReactPortfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built with **React** to showcase my skills, projects, experience, and contact information. This portfolio highlights my work as a Software Engineering undergraduate and demonstrates modern web development techniques.
 
-Currently, two official plugins are available:
+## Deploy link
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+https://thagya.github.io/Reactportfolio/
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- **Home Section:** Introduction with animated text and profile image.
+- **About Section:** Personal background, skills, and education.
+- **Projects Section:** Showcase of personal and academic projects with descriptions.
+- **Experience Section:** Work and internship experiences.
+- **Skills Section:** Technical skills with progress visualization.
+- **Contact Section:** Contact form and social media links.
+- **Download CV:** Direct download of CV from the portfolio.
+- **3D Animations & Effects:** Floating elements, gradients, and hover animations.
+- Fully responsive design for mobile and desktop screens.
+
+## Technologies Used
+
+- **Frontend:** React, Tailwind CSS, Pure CSS for animations.
+- **3D Animations:** `@react-three/fiber`, `@react-three/drei`
+- **Icons:** `lucide-react`
+- **Deployment:** Vercel / Netlify / GitHub Pages
+- **Version Control:** Git, GitHub
+
+## Project Structure
+my-app/
+├─ public/
+│ ├─ images/ # Portfolio images
+│ └─ files/ # CV and other downloadable files
+├─ src/
+│ ├─ components/
+│ │ ├─ sections/ # Hero, About, Projects, Skills, Experience, Contact
+│ │ ├─ 3d/ # Floating 3D elements
+│ │ └─ ui/ # Button, Card, Badge components
+│ ├─ App.jsx
+│ └─ globals.css # Tailwind + custom styles
+├─ package.json
+└─ README.md
+
+
+## Installation
+
+1. Clone the repository:
+
+git clone https://github.com/Thagya/Reactportfolio.git
+
+
+Navigate to the project folder:
+
+cd Reactportfolio/my-app
+
+
+Install dependencies:
+
+npm install
+
+
+Start the development server:
+
+npm run dev
